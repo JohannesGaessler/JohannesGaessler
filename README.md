@@ -11,7 +11,7 @@ I will happily answer your questions via Mumble; just send me an email.
 $\textcolor{red}{\textbf{Emailing me about a temporary ban will result in a permanent one instead.}}$
 
 <!---
-!!yhbFjk57TDr
+!!QS/FSp2fBWm
 u/remove_ayys
 DER RÜTTLER
 -->
